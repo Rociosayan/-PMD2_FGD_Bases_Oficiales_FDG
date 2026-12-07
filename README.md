@@ -8,9 +8,14 @@ La carpeta `casos/03_farmacia_medisur/` contiene el caso de demostración. Los o
 - el esquema completo (`schema.sql`);
 - un CSV por tabla para carga alternativa;
 - el diccionario de datos (`diccionario_datos.csv`);
-- un README con el contexto y el código de carga para Google Colab.
+- un README con el contexto y el código de carga para Google Colab;
+- en cada caso estudiantil, un cuaderno `inicio_colab.ipynb` listo para abrir en Colab.
 
 Las bases incluyen datos ficticios contextualizados por sector y anomalías controladas para las prácticas de calidad, seguridad y gobierno de datos.
+
+## Cuadernos de los estudiantes
+
+En la tabla de casos, **Abrir Colab** lleva al cuaderno propio de cada grupo. La primera celda carga su base oficial y prepara una copia de trabajo. Para conservar el avance, cada grupo debe guardar una copia del cuaderno en Drive. MediSur sigue como caso de demostración.
 
 ## Carga rápida en Google Colab
 
@@ -50,19 +55,18 @@ La última columna de `clientes` es el dato contextual del rubro. Su clasificaci
 
 | Caso | Nombre | Ruta |
 |---|---|---|
-| `01_clinica_vitalsalud` | Clínica VitalSalud | [Abrir](casos/estudiantes/01_clinica_vitalsalud/) |
-| `02_banco_crediandes` | Banco CrediAndes | [Abrir](casos/estudiantes/02_banco_crediandes/) |
+| `01_clinica_vitalsalud` | Clínica VitalSalud | [Archivos](casos/estudiantes/01_clinica_vitalsalud/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/01_clinica_vitalsalud/inicio_colab.ipynb) |
+| `02_banco_crediandes` | Banco CrediAndes | [Archivos](casos/estudiantes/02_banco_crediandes/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/02_banco_crediandes/inicio_colab.ipynb) |
 | `03_farmacia_medisur` | Farmacia MediSur | [Abrir](casos/03_farmacia_medisur/) |
-| `04_vet_cuidapatas` | Veterinaria CuidaPatas | [Abrir](casos/estudiantes/04_vet_cuidapatas/) |
-| `05_hotel_andes_stay` | Hotel Andes Stay | [Abrir](casos/estudiantes/05_hotel_andes_stay/) |
-| `06_logiexpress_urbano` | LogiExpress Urbano | [Abrir](casos/estudiantes/06_logiexpress_urbano/) |
-| `07_universidad_aula360` | Universidad Aula360 | [Abrir](casos/estudiantes/07_universidad_aula360/) |
-| `08_muni_data` | Municipalidad MuniData | [Abrir](casos/estudiantes/08_muni_data/) |
-| `09_retail_online_market` | Retail Online Market | [Abrir](casos/estudiantes/09_retail_online_market/) |
-| `10_agroexport_sol` | AgroExport Sol | [Abrir](casos/estudiantes/10_agroexport_sol/) |
-| `11_energyhome_servicios` | EnergyHome Servicios | [Abrir](casos/estudiantes/11_energyhome_servicios/) |
-| `12_seguros_protege` | Seguros Protege | [Abrir](casos/estudiantes/12_seguros_protege/) |
-| `13_fastfood_norte` | FastFood Norte | [Abrir](casos/estudiantes/13_fastfood_norte/) |
-| `14_manufactura_metaltec` | Manufactura MetalTec | [Abrir](casos/estudiantes/14_manufactura_metaltec/) |
-| `15_telconorte_movil` | TelcoNorte Móvil | [Abrir](casos/estudiantes/15_telconorte_movil/) |
-
+| `04_vet_cuidapatas` | Veterinaria CuidaPatas | [Archivos](casos/estudiantes/04_vet_cuidapatas/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/04_vet_cuidapatas/inicio_colab.ipynb) |
+| `05_hotel_andes_stay` | Hotel Andes Stay | [Archivos](casos/estudiantes/05_hotel_andes_stay/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/05_hotel_andes_stay/inicio_colab.ipynb) |
+| `06_logiexpress_urbano` | LogiExpress Urbano | [Archivos](casos/estudiantes/06_logiexpress_urbano/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/06_logiexpress_urbano/inicio_colab.ipynb) |
+| `07_universidad_aula360` | Universidad Aula360 | [Archivos](casos/estudiantes/07_universidad_aula360/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/07_universidad_aula360/inicio_colab.ipynb) |
+| `08_muni_data` | Municipalidad MuniData | [Archivos](casos/estudiantes/08_muni_data/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/08_muni_data/inicio_colab.ipynb) |
+| `09_retail_online_market` | Retail Online Market | [Archivos](casos/estudiantes/09_retail_online_market/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/09_retail_online_market/inicio_colab.ipynb) |
+| `10_agroexport_sol` | AgroExport Sol | [Archivos](casos/estudiantes/10_agroexport_sol/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/10_agroexport_sol/inicio_colab.ipynb) |
+| `11_energyhome_servicios` | EnergyHome Servicios | [Archivos](casos/estudiantes/11_energyhome_servicios/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/11_energyhome_servicios/inicio_colab.ipynb) |
+| `12_seguros_protege` | Seguros Protege | [Archivos](casos/estudiantes/12_seguros_protege/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/12_seguros_protege/inicio_colab.ipynb) |
+| `13_fastfood_norte` | FastFood Norte | [Archivos](casos/estudiantes/13_fastfood_norte/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/13_fastfood_norte/inicio_colab.ipynb) |
+| `14_manufactura_metaltec` | Manufactura MetalTec | [Archivos](casos/estudiantes/14_manufactura_metaltec/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/14_manufactura_metaltec/inicio_colab.ipynb) |
+| `15_telconorte_movil` | TelcoNorte Móvil | [Archivos](casos/estudiantes/15_telconorte_movil/) · [Abrir Colab](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/15_telconorte_movil/inicio_colab.ipynb) |

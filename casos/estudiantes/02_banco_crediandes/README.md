@@ -30,7 +30,13 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 > y **datos personales/sensibles** para que el equipo los audite y proponga gobierno de datos.
 > Los datos son ficticios.
 
-## Carga en Google Colab
+## Abrir y continuar en Google Colab
+
+[**Abrir el cuaderno de Banco CrediAndes en Colab**](https://colab.research.google.com/github/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/blob/main/casos/estudiantes/02_banco_crediandes/inicio_colab.ipynb)
+
+Ejecuta la primera celda para cargar la base de este caso y preparar una copia de trabajo. Guarda una copia del cuaderno en tu Drive para conservar tus cambios.
+
+## Carga manual en Google Colab
 ```python
 import requests, sqlite3, pandas as pd
 caso = "02_banco_crediandes"
