@@ -1,14 +1,14 @@
-# Clínica VitalSalud
+# Retail Online Market
 
-**Sector:** Salud  |  **Código del caso:** `01_clinica_vitalsalud`
+**Sector:** E-commerce  |  **Código del caso:** `09_retail_online_market`
 
 ## Contexto
-Clínica VitalSalud es una red privada de atención ambulatoria con sedes en Los Olivos, Surco y San Miguel. Registra a sus pacientes, su personal,
-su catálogo de servicios médicos, las operaciones del negocio, los pagos y las incidencias.
+Retail Online Market es una tienda online con reparto a todo Lima Metropolitana. Registra a sus clientes, su personal,
+su catálogo de productos, las operaciones del negocio, los pagos y las incidencias.
 La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 15 del curso).
 
 ## Archivos
-- `01_clinica_vitalsalud.db` — base SQLite oficial del caso.
+- `09_retail_online_market.db` — base SQLite oficial del caso.
 - `schema.sql` — estructura de las 8 tablas y sus claves.
 - `csv/` — cada tabla exportada a CSV (carga alternativa).
 - `diccionario_datos.csv` — metadatos: tabla, columna, tipo, clave y sensibilidad.
@@ -18,8 +18,8 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 |---|---|
 | `sedes` | Locales / puntos de atención. |
 | `empleados` | Personal (incluye datos personales y sueldo). |
-| `clientes` | Pacientes — incluye datos personales y el dato sensible de salud `diagnostico`. |
-| `productos_servicios` | Catálogo de servicios médicos. |
+| `clientes` | Clientes — incluye datos personales y el dato confidencial financiero `tarjeta_terminacion`. |
+| `productos_servicios` | Catálogo de productos. |
 | `operaciones` | Transacciones (tabla de hechos). |
 | `detalle_operacion` | Líneas por operación (N:M con productos). |
 | `pagos` | Pagos por operación. |
@@ -33,8 +33,8 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 ## Carga en Google Colab
 ```python
 import requests, sqlite3, pandas as pd
-caso = "01_clinica_vitalsalud"
-url = "https://raw.githubusercontent.com/Rociosayan/PMD2_FDG_Casos/main/casos/01_clinica_vitalsalud/01_clinica_vitalsalud.db"
+caso = "09_retail_online_market"
+url = "https://raw.githubusercontent.com/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/main/casos/estudiantes/09_retail_online_market/09_retail_online_market.db"
 open("base.sqlite","wb").write(requests.get(url).content)
 conn = sqlite3.connect("base.sqlite")
 display(pd.read_sql_query("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name", conn))

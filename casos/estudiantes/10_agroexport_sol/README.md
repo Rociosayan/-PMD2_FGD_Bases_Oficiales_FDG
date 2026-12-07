@@ -1,14 +1,14 @@
-# EnergyHome Servicios
+# AgroExport Sol
 
-**Sector:** Servicios de energía  |  **Código del caso:** `11_energyhome_servicios`
+**Sector:** Agroexportación  |  **Código del caso:** `10_agroexport_sol`
 
 ## Contexto
-EnergyHome Servicios es una empresa de servicios de energía domiciliaria en Lima Sur. Registra a sus clientes, su personal,
-su catálogo de planes y servicios, las operaciones del negocio, los pagos y las incidencias.
+AgroExport Sol es una empresa agroexportadora del norte con campos en Ica y La Libertad. Registra a sus clientes, su personal,
+su catálogo de productos agrícolas, las operaciones del negocio, los pagos y las incidencias.
 La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 15 del curso).
 
 ## Archivos
-- `11_energyhome_servicios.db` — base SQLite oficial del caso.
+- `10_agroexport_sol.db` — base SQLite oficial del caso.
 - `schema.sql` — estructura de las 8 tablas y sus claves.
 - `csv/` — cada tabla exportada a CSV (carga alternativa).
 - `diccionario_datos.csv` — metadatos: tabla, columna, tipo, clave y sensibilidad.
@@ -18,8 +18,8 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 |---|---|
 | `sedes` | Locales / puntos de atención. |
 | `empleados` | Personal (incluye datos personales y sueldo). |
-| `clientes` | Clientes — incluye datos personales y el dato confidencial de consumo `consumo_kwh`. |
-| `productos_servicios` | Catálogo de planes y servicios. |
+| `clientes` | Clientes — incluye datos personales y el dato comercial contextual `pais_destino`. |
+| `productos_servicios` | Catálogo de productos agrícolas. |
 | `operaciones` | Transacciones (tabla de hechos). |
 | `detalle_operacion` | Líneas por operación (N:M con productos). |
 | `pagos` | Pagos por operación. |
@@ -33,8 +33,8 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 ## Carga en Google Colab
 ```python
 import requests, sqlite3, pandas as pd
-caso = "11_energyhome_servicios"
-url = "https://raw.githubusercontent.com/Rociosayan/PMD2_FDG_Casos/main/casos/11_energyhome_servicios/11_energyhome_servicios.db"
+caso = "10_agroexport_sol"
+url = "https://raw.githubusercontent.com/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/main/casos/estudiantes/10_agroexport_sol/10_agroexport_sol.db"
 open("base.sqlite","wb").write(requests.get(url).content)
 conn = sqlite3.connect("base.sqlite")
 display(pd.read_sql_query("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name", conn))

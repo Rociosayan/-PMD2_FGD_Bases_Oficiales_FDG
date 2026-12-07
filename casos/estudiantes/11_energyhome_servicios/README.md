@@ -1,14 +1,14 @@
-# Municipalidad MuniData
+# EnergyHome Servicios
 
-**Sector:** Sector público  |  **Código del caso:** `08_muni_data`
+**Sector:** Servicios de energía  |  **Código del caso:** `11_energyhome_servicios`
 
 ## Contexto
-Municipalidad MuniData es una gobierno local que atiende trámites y servicios al ciudadano. Registra a sus ciudadanos, su personal,
-su catálogo de trámites y servicios, las operaciones del negocio, los pagos y las incidencias.
+EnergyHome Servicios es una empresa de servicios de energía domiciliaria en Lima Sur. Registra a sus clientes, su personal,
+su catálogo de planes y servicios, las operaciones del negocio, los pagos y las incidencias.
 La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 15 del curso).
 
 ## Archivos
-- `08_muni_data.db` — base SQLite oficial del caso.
+- `11_energyhome_servicios.db` — base SQLite oficial del caso.
 - `schema.sql` — estructura de las 8 tablas y sus claves.
 - `csv/` — cada tabla exportada a CSV (carga alternativa).
 - `diccionario_datos.csv` — metadatos: tabla, columna, tipo, clave y sensibilidad.
@@ -18,8 +18,8 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 |---|---|
 | `sedes` | Locales / puntos de atención. |
 | `empleados` | Personal (incluye datos personales y sueldo). |
-| `clientes` | Ciudadanos — incluye datos personales y el dato personal contextual del trámite `tipo_tramite`. |
-| `productos_servicios` | Catálogo de trámites y servicios. |
+| `clientes` | Clientes — incluye datos personales y el dato confidencial de consumo `consumo_kwh`. |
+| `productos_servicios` | Catálogo de planes y servicios. |
 | `operaciones` | Transacciones (tabla de hechos). |
 | `detalle_operacion` | Líneas por operación (N:M con productos). |
 | `pagos` | Pagos por operación. |
@@ -33,8 +33,8 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 ## Carga en Google Colab
 ```python
 import requests, sqlite3, pandas as pd
-caso = "08_muni_data"
-url = "https://raw.githubusercontent.com/Rociosayan/PMD2_FDG_Casos/main/casos/08_muni_data/08_muni_data.db"
+caso = "11_energyhome_servicios"
+url = "https://raw.githubusercontent.com/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/main/casos/estudiantes/11_energyhome_servicios/11_energyhome_servicios.db"
 open("base.sqlite","wb").write(requests.get(url).content)
 conn = sqlite3.connect("base.sqlite")
 display(pd.read_sql_query("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name", conn))

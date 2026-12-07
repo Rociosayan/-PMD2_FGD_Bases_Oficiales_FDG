@@ -1,14 +1,14 @@
-# Banco CrediAndes
+# Clínica VitalSalud
 
-**Sector:** Finanzas  |  **Código del caso:** `02_banco_crediandes`
+**Sector:** Salud  |  **Código del caso:** `01_clinica_vitalsalud`
 
 ## Contexto
-Banco CrediAndes es una banco de microfinanzas con agencias en Lima Norte y Callao. Registra a sus clientes, su personal,
-su catálogo de productos financieros, las operaciones del negocio, los pagos y las incidencias.
+Clínica VitalSalud es una red privada de atención ambulatoria con sedes en Los Olivos, Surco y San Miguel. Registra a sus pacientes, su personal,
+su catálogo de servicios médicos, las operaciones del negocio, los pagos y las incidencias.
 La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 15 del curso).
 
 ## Archivos
-- `02_banco_crediandes.db` — base SQLite oficial del caso.
+- `01_clinica_vitalsalud.db` — base SQLite oficial del caso.
 - `schema.sql` — estructura de las 8 tablas y sus claves.
 - `csv/` — cada tabla exportada a CSV (carga alternativa).
 - `diccionario_datos.csv` — metadatos: tabla, columna, tipo, clave y sensibilidad.
@@ -18,8 +18,8 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 |---|---|
 | `sedes` | Locales / puntos de atención. |
 | `empleados` | Personal (incluye datos personales y sueldo). |
-| `clientes` | Clientes — incluye datos personales y el dato confidencial financiero `saldo_cuenta`. |
-| `productos_servicios` | Catálogo de productos financieros. |
+| `clientes` | Pacientes — incluye datos personales y el dato sensible de salud `diagnostico`. |
+| `productos_servicios` | Catálogo de servicios médicos. |
 | `operaciones` | Transacciones (tabla de hechos). |
 | `detalle_operacion` | Líneas por operación (N:M con productos). |
 | `pagos` | Pagos por operación. |
@@ -33,8 +33,8 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 ## Carga en Google Colab
 ```python
 import requests, sqlite3, pandas as pd
-caso = "02_banco_crediandes"
-url = "https://raw.githubusercontent.com/Rociosayan/PMD2_FDG_Casos/main/casos/02_banco_crediandes/02_banco_crediandes.db"
+caso = "01_clinica_vitalsalud"
+url = "https://raw.githubusercontent.com/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/main/casos/estudiantes/01_clinica_vitalsalud/01_clinica_vitalsalud.db"
 open("base.sqlite","wb").write(requests.get(url).content)
 conn = sqlite3.connect("base.sqlite")
 display(pd.read_sql_query("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name", conn))

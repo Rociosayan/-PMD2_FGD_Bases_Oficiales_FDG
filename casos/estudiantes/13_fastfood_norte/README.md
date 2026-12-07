@@ -1,14 +1,14 @@
-# Universidad Aula360
+# FastFood Norte
 
-**Sector:** Educación  |  **Código del caso:** `07_universidad_aula360`
+**Sector:** Alimentos y bebidas  |  **Código del caso:** `13_fastfood_norte`
 
 ## Contexto
-Universidad Aula360 es una institución educativa con campus en Lima y filiales virtuales. Registra a sus estudiantes, su personal,
-su catálogo de cursos y programas, las operaciones del negocio, los pagos y las incidencias.
+FastFood Norte es una cadena de comida rápida con locales en Lima Norte. Registra a sus clientes, su personal,
+su catálogo de productos de menú, las operaciones del negocio, los pagos y las incidencias.
 La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 15 del curso).
 
 ## Archivos
-- `07_universidad_aula360.db` — base SQLite oficial del caso.
+- `13_fastfood_norte.db` — base SQLite oficial del caso.
 - `schema.sql` — estructura de las 8 tablas y sus claves.
 - `csv/` — cada tabla exportada a CSV (carga alternativa).
 - `diccionario_datos.csv` — metadatos: tabla, columna, tipo, clave y sensibilidad.
@@ -18,8 +18,8 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 |---|---|
 | `sedes` | Locales / puntos de atención. |
 | `empleados` | Personal (incluye datos personales y sueldo). |
-| `clientes` | Estudiantes — incluye datos personales y el dato confidencial académico `promedio_notas`. |
-| `productos_servicios` | Catálogo de cursos y programas. |
+| `clientes` | Clientes — incluye datos personales y el dato personal restringido de entrega `direccion_delivery`. |
+| `productos_servicios` | Catálogo de productos de menú. |
 | `operaciones` | Transacciones (tabla de hechos). |
 | `detalle_operacion` | Líneas por operación (N:M con productos). |
 | `pagos` | Pagos por operación. |
@@ -33,8 +33,8 @@ La dirección necesita **ordenar, auditar y gobernar** estos datos (semanas 9 a 
 ## Carga en Google Colab
 ```python
 import requests, sqlite3, pandas as pd
-caso = "07_universidad_aula360"
-url = "https://raw.githubusercontent.com/Rociosayan/PMD2_FDG_Casos/main/casos/07_universidad_aula360/07_universidad_aula360.db"
+caso = "13_fastfood_norte"
+url = "https://raw.githubusercontent.com/Rociosayan/-PMD2_FGD_Bases_Oficiales_FDG/main/casos/estudiantes/13_fastfood_norte/13_fastfood_norte.db"
 open("base.sqlite","wb").write(requests.get(url).content)
 conn = sqlite3.connect("base.sqlite")
 display(pd.read_sql_query("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name", conn))
